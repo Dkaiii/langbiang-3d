@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e2120" />
+    <link rel="icon" href="./langbiang.svg" />
+    <title>Langbiang 3D · Đà Lạt</title>
+  </head>
+  <body style="margin: 0; background: #0e2120; color: white">
+    <div id="root">
+      <noscript>Bật JavaScript trong trình duyệt để xem bản đồ Langbiang 3D.</noscript>
+      <div
+        id="file-open"
+        hidden
+        style="max-width: 32rem; margin: 18vh auto; padding: 24px; font: 16px/1.65 system-ui"
+      >
+        <strong style="font-size: 24px; color: #d4fa81">Langbiang 3D</strong>
+        <p>Trình duyệt cần máy chủ cục bộ để tải địa hình và chạy bản đồ.</p>
+        <p>
+          Trên Windows, giải nén toàn bộ thư mục và mở <strong>langbiang.cmd</strong>. Giữ cửa sổ lệnh mở
+          trong khi xem.
+        </p>
+      </div>
+      <script>
+        if (location.protocol === 'file:') document.getElementById('file-open').hidden = false
+      </script>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

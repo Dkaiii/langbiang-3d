@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bin binary
+*.png binary
+*.webp binary
+*.webm binary
+*.woff2 binary
+# The manifest covers the exact bytes of generated GeoJSON, JSON and Markdown.
+public/data/* -text whitespace=cr-at-eol
